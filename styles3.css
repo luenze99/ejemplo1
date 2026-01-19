@@ -1,0 +1,40 @@
+body {
+    text-align: center;             
+    background-color: #c3c0c08d;   
+    margin: 0;
+    padding: 20px;
+}
+
+.cajita {
+    display: inline-block;   
+    width: 25%;               
+    background-color: white;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#img_principal {
+    width: 40%;
+    height: 310px;            
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .cajita {
+        display: block;
+        width: 90%;
+        margin: 15px auto;
+    }
+    #img_principal {
+        width: 80%;
+        height: auto;
+    }
+}
